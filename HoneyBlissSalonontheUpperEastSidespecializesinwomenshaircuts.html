@@ -1,0 +1,533 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Womens Haircut NYC | Honey Bliss Salon Upper East Side | 929-224-5197</title>
+<meta name="description" content="Womens Haircut NYC at Honey Bliss Salon — precision haircuts, layered cuts, blowouts, color, highlights, extensions & keratin smoothing. Upper East Side, NY 10028. Mon–Sun 9AM–5PM. Call 929-224-5197."/>
+<link rel="canonical" href="http://www.honeyblisssalon.com/"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Nunito',sans-serif;font-size:16px;color:#1c2a20;background:#f5fbf6;}
+a{text-decoration:none;color:inherit;}
+:root{
+  --sage:#3d7a52;
+  --sage2:#4f9467;
+  --sage3:#72b087;
+  --sage-light:#edf7f0;
+  --sage-pale:#f3fbf5;
+  --peach:#e87a55;
+  --peach2:#f0906c;
+  --peach3:#f7b49a;
+  --cream:#f5fbf6;
+  --ivory:#ecf7ef;
+  --linen:#e2f1e7;
+  --beige:#d5eadb;
+  --warm-white:#fafefb;
+  --espresso:#1c2a20;
+  --muted:#526657;
+  --border:#c2deca;
+  --white:#ffffff;
+  --shadow:0 6px 40px rgba(61,122,82,0.10);
+  --radius:4px;--radius2:16px;
+}
+header{position:sticky;top:0;z-index:1000;background:var(--warm-white);border-bottom:1px solid var(--border);box-shadow:0 2px 18px rgba(61,122,82,0.07);}
+.header-inner{max-width:1320px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:76px;gap:16px;}
+.logo-wrap{display:flex;align-items:center;gap:14px;}
+.logo-wrap img{height:46px;width:auto;object-fit:contain;border-radius:10px;}
+.logo-text{font-family:'Josefin Sans',sans-serif;color:var(--espresso);}
+.logo-text strong{display:block;font-size:17px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;}
+.logo-text small{display:block;font-size:9.5px;font-weight:400;color:var(--peach);letter-spacing:3px;text-transform:uppercase;margin-top:2px;font-family:'Nunito',sans-serif;}
+nav{display:flex;align-items:center;gap:4px;}
+nav a{color:var(--muted);font-size:13px;font-weight:600;padding:8px 16px;border-radius:var(--radius);transition:color .2s,background .2s;letter-spacing:.8px;text-transform:uppercase;}
+nav a:hover,nav a.active{color:var(--espresso);background:var(--sage-light);}
+.hdr-right{display:flex;align-items:center;gap:14px;}
+.hdr-phone{color:var(--sage);font-size:13px;font-weight:700;display:flex;align-items:center;gap:7px;padding:8px 18px;border:1.5px solid var(--border);border-radius:30px;transition:border-color .2s,background .2s;letter-spacing:.5px;}
+.hdr-phone:hover{border-color:var(--sage2);background:var(--sage-light);}
+.btn-book{background:linear-gradient(135deg,var(--peach),var(--peach2));color:#fff;font-size:12.5px;font-weight:700;padding:10px 26px;border-radius:30px;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 3px 16px rgba(232,122,85,0.40);letter-spacing:.8px;text-transform:uppercase;}
+.btn-book:hover{transform:translateY(-1px);box-shadow:0 6px 24px rgba(232,122,85,0.55);}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;}
+.hamburger span{width:24px;height:2px;background:var(--sage2);display:block;border-radius:2px;transition:all .3s;}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.mobile-nav{display:none;background:var(--warm-white);flex-direction:column;padding:12px 28px 24px;border-top:1px solid var(--border);}
+.mobile-nav a{color:var(--muted);font-size:16px;padding:12px 0;border-bottom:1px solid var(--border);display:block;}
+.mobile-nav.open{display:flex;}
+.page{display:none;}.page.active{display:block;}
+.ticker{background:linear-gradient(90deg,var(--sage),var(--sage2));padding:10px 0;overflow:hidden;}
+.ticker-inner{display:flex;animation:ticker 34s linear infinite;white-space:nowrap;}
+.ticker span{padding:0 48px;color:rgba(255,255,255,.97);font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;}
+.ticker span::after{content:'◇';margin-left:48px;opacity:.5;}
+@keyframes ticker{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+.hero{background:var(--ivory);min-height:90vh;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden;}
+.hero-left{padding:100px 64px 80px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2;}
+.hero-label{display:inline-flex;align-items:center;gap:10px;margin-bottom:32px;}
+.hero-label-line{width:36px;height:1px;background:var(--peach);}
+.hero-label-text{color:var(--peach);font-size:10.5px;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;}
+.hero h1{font-family:'Josefin Sans',sans-serif;color:var(--espresso);font-size:clamp(2.5rem,5.2vw,4.8rem);font-weight:700;line-height:1.12;margin-bottom:28px;text-transform:uppercase;letter-spacing:2px;}
+.hero h1 em{font-style:italic;color:var(--sage2);font-weight:300;text-transform:none;letter-spacing:1px;}
+.hero h1 strong{display:block;font-weight:700;}
+.hero-desc{color:var(--muted);font-size:15.5px;line-height:1.9;max-width:420px;margin-bottom:48px;font-weight:400;}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;align-items:center;}
+.btn-primary{background:linear-gradient(135deg,var(--sage),var(--sage2));color:#fff;font-size:13px;font-weight:700;padding:15px 38px;border-radius:30px;border:none;cursor:pointer;transition:transform .25s,box-shadow .25s;display:inline-block;box-shadow:0 4px 24px rgba(61,122,82,0.40);letter-spacing:1px;text-transform:uppercase;}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 36px rgba(61,122,82,0.55);}
+.btn-ghost{background:transparent;color:var(--espresso);font-size:13px;font-weight:600;padding:14px 32px;border-radius:30px;border:1.5px solid var(--border);cursor:pointer;transition:border-color .2s,background .2s;display:inline-block;letter-spacing:.8px;}
+.btn-ghost:hover{border-color:var(--sage2);background:var(--sage-light);}
+.hero-stats{display:flex;gap:40px;margin-top:64px;padding-top:48px;border-top:1px solid var(--border);flex-wrap:wrap;}
+.hstat-num{font-family:'Josefin Sans',sans-serif;font-size:2.4rem;font-weight:700;color:var(--peach);line-height:1;letter-spacing:1px;}
+.hstat-lbl{color:var(--muted);font-size:10.5px;letter-spacing:2px;text-transform:uppercase;margin-top:6px;font-weight:600;}
+.hero-right{position:relative;overflow:hidden;}
+.hero-right::before{content:'';position:absolute;inset:0;background:linear-gradient(to right,var(--ivory) 0%,transparent 28%);z-index:1;}
+.hero-img{width:100%;height:100%;object-fit:cover;}
+.hero-badge-float{position:absolute;bottom:48px;right:40px;z-index:3;background:rgba(61,122,82,0.92);backdrop-filter:blur(8px);color:#fff;padding:22px 30px;border-radius:var(--radius2);text-align:center;}
+.hero-badge-float strong{display:block;font-family:'Josefin Sans',sans-serif;font-size:1.7rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;}
+.hero-badge-float span{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;opacity:.95;}
+.service-marquee{background:var(--linen);padding:18px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);overflow:hidden;}
+.marquee-inner{display:flex;animation:ticker 40s linear infinite;white-space:nowrap;}
+.marquee-item{padding:0 36px;color:var(--espresso);font-size:12px;letter-spacing:2.5px;text-transform:uppercase;font-weight:700;}
+.marquee-item::after{content:'✦';margin-left:36px;color:var(--peach);font-size:8px;vertical-align:middle;}
+section{padding:96px 24px;}
+.container{max-width:1240px;margin:0 auto;}
+.sec-eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:16px;}
+.eyebrow-line{width:32px;height:1px;background:var(--peach);}
+.eyebrow-text{color:var(--peach);font-size:10px;font-weight:700;letter-spacing:3.5px;text-transform:uppercase;}
+.sec-title{font-family:'Josefin Sans',sans-serif;font-size:clamp(2rem,4vw,3.4rem);font-weight:700;color:var(--espresso);line-height:1.18;margin-bottom:20px;text-transform:uppercase;letter-spacing:2px;}
+.sec-title em{font-style:italic;color:var(--sage2);font-weight:300;text-transform:none;letter-spacing:1px;}
+.sec-sub{color:var(--muted);font-size:15.5px;line-height:1.88;max-width:560px;font-weight:400;margin-bottom:52px;}
+.centered{text-align:center;}
+.centered .sec-eyebrow{justify-content:center;}
+.bg-ivory{background:var(--ivory);}
+.bg-linen{background:var(--linen);}
+.bg-cream{background:var(--warm-white);}
+.features-split{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.features-img-col{position:relative;}
+.features-img-col img{width:100%;border-radius:var(--radius2);display:block;box-shadow:0 24px 64px rgba(61,122,82,0.14);}
+.feat-accent{position:absolute;top:-24px;left:-24px;width:180px;height:180px;border:2px solid var(--sage3);border-radius:var(--radius2);opacity:.35;pointer-events:none;}
+.feat-badge{position:absolute;bottom:-28px;right:-28px;background:var(--peach);color:#fff;border-radius:var(--radius2);padding:24px 30px;text-align:center;box-shadow:0 8px 32px rgba(232,122,85,0.45);}
+.feat-badge strong{display:block;font-family:'Josefin Sans',sans-serif;font-size:2rem;font-weight:700;line-height:1;letter-spacing:1px;text-transform:uppercase;}
+.feat-badge small{font-size:10.5px;letter-spacing:2px;text-transform:uppercase;opacity:.95;}
+.features-list{display:flex;flex-direction:column;gap:22px;margin:32px 0;}
+.feat-item{display:flex;gap:18px;align-items:flex-start;}
+.feat-icon{width:50px;height:50px;border-radius:50%;background:linear-gradient(135deg,var(--sage),var(--sage2));flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:20px;}
+.feat-body h4{font-family:'Josefin Sans',sans-serif;font-size:18px;font-weight:700;color:var(--espresso);margin-bottom:6px;letter-spacing:.5px;text-transform:uppercase;}
+.feat-body p{color:var(--muted);font-size:14px;line-height:1.74;font-weight:400;}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--border);}
+.svc-tile{background:var(--warm-white);padding:0;position:relative;transition:background .25s;overflow:hidden;}
+.svc-tile-img{width:100%;height:200px;object-fit:cover;display:block;}
+.svc-tile-body{padding:34px;}
+.svc-tile:hover{background:var(--sage-pale);}
+.svc-num{font-family:'Josefin Sans',sans-serif;font-size:3.5rem;font-weight:700;color:var(--linen);position:absolute;top:200px;right:18px;line-height:1;pointer-events:none;letter-spacing:2px;}
+.svc-tile h3{font-family:'Josefin Sans',sans-serif;font-size:19px;font-weight:700;color:var(--espresso);margin:28px 0 12px;letter-spacing:.5px;text-transform:uppercase;}
+.svc-tile p{color:var(--muted);font-size:14px;line-height:1.74;font-weight:400;margin-bottom:22px;}
+.svc-link{color:var(--sage2);font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;display:flex;align-items:center;gap:6px;cursor:pointer;}
+.svc-link::after{content:'→';transition:transform .2s;}
+.svc-tile:hover .svc-link::after{transform:translateX(4px);}
+.about-editorial{display:grid;grid-template-columns:5fr 7fr;gap:0;min-height:600px;}
+.about-img-side{position:relative;overflow:hidden;}
+.about-img-side img{width:100%;height:100%;object-fit:cover;display:block;}
+.about-img-side::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,transparent 60%,var(--ivory) 100%);}
+.about-text-side{background:var(--ivory);padding:80px 60px;display:flex;flex-direction:column;justify-content:center;}
+.about-text-side p{color:var(--muted);font-size:15.5px;line-height:1.90;margin-bottom:18px;font-weight:400;}
+.about-checks{list-style:none;margin:28px 0 36px;}
+.about-checks li{display:flex;align-items:center;gap:12px;color:var(--espresso);font-size:15px;padding:10px 0;border-bottom:1px solid var(--border);font-weight:500;}
+.about-checks li:last-child{border-bottom:none;}
+.check-dot{width:8px;height:8px;border-radius:50%;background:var(--peach);flex-shrink:0;}
+.testi-layout{display:grid;grid-template-columns:1fr 2fr;gap:56px;align-items:start;}
+.testi-left{position:sticky;top:100px;}
+.testi-left .big-quote{font-family:'Josefin Sans',sans-serif;font-size:9rem;color:var(--sage3);opacity:.2;line-height:.7;margin-bottom:-20px;font-weight:700;}
+.testi-right{display:flex;flex-direction:column;gap:24px;}
+.testi-card{background:var(--white);border-radius:var(--radius2);padding:36px;box-shadow:var(--shadow);border:1px solid var(--border);position:relative;}
+.stars{color:var(--peach);font-size:15px;letter-spacing:3px;margin-bottom:16px;}
+.testi-card p{color:var(--espresso);font-size:15.5px;line-height:1.82;font-family:'Nunito',sans-serif;font-style:italic;margin-bottom:22px;font-weight:400;}
+.testi-author{display:flex;align-items:center;gap:14px;}
+.testi-avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--sage),var(--sage2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:17px;font-family:'Josefin Sans',sans-serif;}
+.testi-name{font-weight:700;font-size:14px;color:var(--espresso);letter-spacing:.5px;}
+.testi-loc{font-size:12px;color:var(--muted);}
+.testi-tag{position:absolute;top:28px;right:28px;background:var(--sage-light);color:var(--sage2);font-size:9.5px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:5px 12px;border-radius:20px;}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+.why-card{border:1px solid var(--border);border-radius:var(--radius2);padding:36px 26px;background:var(--white);transition:transform .2s,box-shadow .2s,border-color .2s;}
+.why-card:hover{transform:translateY(-6px);box-shadow:0 16px 52px rgba(61,122,82,0.10);border-color:var(--sage3);}
+.why-icon{width:54px;height:54px;border-radius:16px;background:var(--sage-light);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin-bottom:20px;font-size:24px;}
+.why-card h3{font-family:'Josefin Sans',sans-serif;font-size:17px;font-weight:700;color:var(--espresso);margin-bottom:10px;letter-spacing:.5px;text-transform:uppercase;}
+.why-card p{color:var(--muted);font-size:14px;line-height:1.72;font-weight:400;}
+.faq-cols{display:grid;grid-template-columns:1fr 2fr;gap:72px;align-items:start;}
+.faq-sidebar{position:sticky;top:100px;}
+.faq-sidebar .big-text{font-family:'Josefin Sans',sans-serif;font-size:4.2rem;font-weight:700;color:var(--espresso);line-height:1.12;margin-bottom:16px;text-transform:uppercase;letter-spacing:2px;}
+.faq-sidebar p{color:var(--muted);font-size:15px;line-height:1.80;font-weight:400;margin-bottom:28px;}
+.faq-list{display:flex;flex-direction:column;gap:0;}
+.faq-item{border-bottom:1px solid var(--border);}
+.faq-q{padding:22px 0;font-weight:600;font-size:15.5px;color:var(--espresso);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;user-select:none;}
+.faq-q svg{flex-shrink:0;transition:transform .3s;color:var(--peach);}
+.faq-q.open svg{transform:rotate(180deg);}
+.faq-q.open{color:var(--sage2);}
+.faq-a{display:none;padding:0 0 22px;color:var(--muted);font-size:15px;line-height:1.80;font-weight:400;}
+.faq-a.open{display:block;}
+.contact-section{background:var(--sage-light);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+.contact-form-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--radius2);padding:48px;box-shadow:var(--shadow);}
+.contact-form-wrap h3{font-family:'Josefin Sans',sans-serif;color:var(--espresso);font-size:1.9rem;font-weight:700;margin-bottom:8px;text-transform:uppercase;letter-spacing:1.5px;}
+.contact-form-wrap > p{color:var(--muted);font-size:14px;margin-bottom:32px;font-weight:400;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.form-group{margin-bottom:18px;}
+.form-group label{display:block;font-size:10px;font-weight:700;color:var(--sage2);margin-bottom:8px;letter-spacing:2.5px;text-transform:uppercase;}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:13px 16px;border:1.5px solid var(--border);border-radius:var(--radius);font-family:'Nunito',sans-serif;font-size:15px;color:var(--espresso);background:var(--sage-pale);transition:border-color .2s,background .2s;outline:none;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--sage2);background:#fff;box-shadow:0 0 0 3px rgba(61,122,82,0.08);}
+.form-group textarea{resize:vertical;min-height:110px;}
+.form-submit{width:100%;padding:16px;background:linear-gradient(135deg,var(--sage),var(--sage2));color:#fff;font-size:14px;font-weight:700;border:none;border-radius:30px;cursor:pointer;transition:transform .2s,box-shadow .2s;font-family:'Nunito',sans-serif;box-shadow:0 4px 20px rgba(61,122,82,0.35);letter-spacing:1px;text-transform:uppercase;}
+.form-submit:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(61,122,82,0.50);}
+.success-msg{display:none;background:var(--sage-light);color:var(--sage2);border-radius:var(--radius);padding:14px 18px;font-weight:700;margin-top:14px;text-align:center;font-size:14px;border:1px solid var(--sage3);}
+.contact-details{display:flex;flex-direction:column;gap:0;}
+.contact-details-header{margin-bottom:36px;}
+.contact-details-header h3{font-family:'Josefin Sans',sans-serif;color:var(--espresso);font-size:1.9rem;font-weight:700;margin-bottom:10px;text-transform:uppercase;letter-spacing:1.5px;}
+.contact-details-header p{color:var(--muted);font-size:14px;line-height:1.80;font-weight:400;}
+.detail-item{padding:22px 0;border-bottom:1px solid var(--border);display:flex;gap:18px;align-items:flex-start;}
+.detail-icon{width:44px;height:44px;border-radius:12px;background:var(--sage-light);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:18px;}
+.detail-item h4{font-size:10px;color:var(--muted);font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:5px;}
+.detail-item a,.detail-item span{font-size:15px;font-weight:500;color:var(--espresso);}
+.detail-item a:hover{color:var(--sage2);}
+.map-embed{border-radius:var(--radius2);overflow:hidden;margin-top:28px;border:1px solid var(--border);}
+.map-embed iframe{width:100%;display:block;}
+.gmaps-btn{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--sage);color:#fff;padding:14px 24px;border-radius:var(--radius2);font-weight:700;font-size:13px;margin-top:16px;transition:background .2s;width:100%;letter-spacing:1px;text-transform:uppercase;}
+.gmaps-btn:hover{background:var(--sage2);}
+.cta-strip{background:linear-gradient(135deg,var(--sage),var(--sage2));padding:80px 24px;text-align:center;position:relative;overflow:hidden;}
+.cta-strip::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(232,122,85,0.22) 0%,transparent 60%);}
+.cta-strip *{position:relative;}
+.cta-strip h2{font-family:'Josefin Sans',sans-serif;color:#fff;font-size:clamp(1.9rem,4vw,3.2rem);font-weight:700;margin-bottom:14px;line-height:1.18;text-transform:uppercase;letter-spacing:2px;}
+.cta-strip h2 em{font-style:italic;font-weight:300;text-transform:none;letter-spacing:1px;}
+.cta-strip p{color:rgba(255,255,255,0.88);font-size:15.5px;max-width:540px;margin:0 auto 40px;line-height:1.80;font-weight:400;}
+.cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.btn-white{background:#fff;color:var(--sage);font-size:13px;font-weight:700;padding:15px 38px;border-radius:30px;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;display:inline-block;box-shadow:0 4px 24px rgba(0,0,0,0.12);letter-spacing:1px;text-transform:uppercase;}
+.btn-white:hover{transform:translateY(-2px);}
+.btn-outline-white{background:transparent;color:#fff;font-size:13px;font-weight:600;padding:14px 32px;border-radius:30px;border:2px solid rgba(255,255,255,.55);cursor:pointer;transition:background .2s;display:inline-block;letter-spacing:.8px;}
+.btn-outline-white:hover{background:rgba(255,255,255,0.15);}
+.float-cta{position:fixed;bottom:28px;right:28px;z-index:999;}
+.float-btn{background:linear-gradient(135deg,var(--peach),var(--peach2));color:#fff;border-radius:50px;padding:13px 22px;display:flex;align-items:center;gap:9px;box-shadow:0 4px 28px rgba(232,122,85,0.55);font-weight:700;font-size:14px;white-space:nowrap;transition:transform .2s;animation:gpulse 3s infinite;letter-spacing:.5px;}
+.float-btn:hover{transform:scale(1.04);}
+@keyframes gpulse{0%,100%{box-shadow:0 4px 28px rgba(232,122,85,0.55);}50%{box-shadow:0 4px 48px rgba(232,122,85,0.85);}}
+footer{background:var(--ivory);color:var(--muted);padding:72px 24px 32px;border-top:1px solid var(--border);}
+.footer-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:2.5fr 1fr 1fr 1.5fr;gap:52px;}
+.footer-brand img{height:46px;margin-bottom:18px;border-radius:10px;}
+.footer-brand h4{font-family:'Josefin Sans',sans-serif;color:var(--espresso);font-size:18px;font-weight:700;margin-bottom:12px;text-transform:uppercase;letter-spacing:1px;}
+.footer-brand p{font-size:13.5px;line-height:1.80;max-width:280px;color:var(--muted);font-weight:400;}
+.footer-col h5{color:var(--espresso);font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:18px;}
+.footer-col ul{list-style:none;}
+.footer-col ul li{margin-bottom:10px;}
+.footer-col ul li a{font-size:13.5px;color:var(--muted);font-weight:400;transition:color .2s;}
+.footer-col ul li a:hover{color:var(--sage2);}
+.footer-col p{font-size:13.5px;color:var(--muted);line-height:1.80;font-weight:400;}
+.footer-col a{color:var(--muted);transition:color .2s;}
+.footer-col a:hover{color:var(--sage2);}
+.footer-divider{border:none;border-top:1px solid var(--border);margin:52px auto 24px;max-width:1240px;}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;max-width:1240px;margin:0 auto;font-size:12.5px;color:var(--muted);flex-wrap:wrap;gap:12px;}
+@media(max-width:1024px){.svc-grid{grid-template-columns:repeat(2,1fr);}.footer-grid{grid-template-columns:1fr 1fr;}.why-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:auto;}.hero-right{height:420px;}.hero-left{padding:80px 28px 60px;}.about-editorial{grid-template-columns:1fr;}.about-img-side{height:360px;}.about-text-side{padding:48px 28px;}.features-split{grid-template-columns:1fr;gap:48px;}.contact-grid{grid-template-columns:1fr;}.testi-layout{grid-template-columns:1fr;}.faq-cols{grid-template-columns:1fr;}.form-row{grid-template-columns:1fr;}.footer-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:700px){nav{display:none;}.hamburger{display:flex;}.btn-book{display:none;}.hero-stats{gap:20px;}.svc-grid{grid-template-columns:1fr;}.why-grid{grid-template-columns:1fr;}.float-btn .call-text{display:none;}.float-btn{padding:14px;border-radius:50%;}.header-inner{padding:0 20px;}.footer-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<div class="ticker">
+  <div class="ticker-inner">
+    <span>Womens Haircut NYC</span><span>Precision Haircut</span><span>Layered Haircut</span><span>Hair Color NYC</span><span>Blowout Styling</span><span>Hair Highlights</span><span>Women's Hair Extensions</span><span>Upper East Side Salon</span><span>Manhattan NYC</span><span>Mon–Sun Open</span><span>Womens Haircut NYC</span><span>Precision Haircut</span><span>Layered Haircut</span><span>Hair Color NYC</span><span>Blowout Styling</span><span>Hair Highlights</span><span>Women's Hair Extensions</span><span>Upper East Side Salon</span><span>Manhattan NYC</span><span>Mon–Sun Open</span>
+  </div>
+</div>
+
+<header>
+  <div class="header-inner">
+    <div class="logo-wrap">
+      <img src="https://s.floomby.com/uploads/s/010726/vgV17QUW.jpg?download=1&name=Screenshot-01-07-2026%2005:10:23.jpg" alt="Honey Bliss Salon Logo" onerror="this.style.display='none'"/>
+      <div class="logo-text"><strong>Honey Bliss Salon</strong><small>Women's Cuts · Color · Manhattan</small></div>
+    </div>
+    <nav>
+      <a href="#" class="nav-link active" onclick="showPage('page-home',this);return false;">Home</a>
+      <a href="#" class="nav-link" onclick="showPage('page-about',this);return false;">About</a>
+      <a href="#" class="nav-link" onclick="showPage('page-services',this);return false;">Services</a>
+      <a href="#" class="nav-link" onclick="showPage('page-contact',this);return false;">Contact</a>
+    </nav>
+    <div class="hdr-right">
+      <a href="tel:9292245197" class="hdr-phone">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        929-224-5197
+      </a>
+      <button class="btn-book" onclick="showPage('page-contact',null)">Book Now</button>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#" onclick="showPage('page-home',null);toggleMenu();return false;">Home</a>
+    <a href="#" onclick="showPage('page-about',null);toggleMenu();return false;">About</a>
+    <a href="#" onclick="showPage('page-services',null);toggleMenu();return false;">Services</a>
+    <a href="#" onclick="showPage('page-contact',null);toggleMenu();return false;">Contact</a>
+  </div>
+</header>
+
+<!-- HOME -->
+<div id="page-home" class="page active">
+  <section class="hero" style="padding:0;">
+    <div class="hero-left">
+      <div class="hero-label"><div class="hero-label-line"></div><div class="hero-label-text">Upper East Side · NY 10028 · Open Daily</div></div>
+      <h1><strong>Cut. Color.</strong><em>Confidence.</em></h1>
+      <p class="hero-desc">Honey Bliss Salon on the Upper East Side specializes in women's haircuts, precision styling, hair color, highlights, and extensions — giving every client a look that's as individual as she is, in the heart of Manhattan.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="showPage('page-contact',null)">Book Appointment</button>
+        <a href="tel:9292245197" class="btn-ghost">Call 929-224-5197</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><div class="hstat-num">5★</div><div class="hstat-lbl">Google Rated</div></div>
+        <div class="hstat"><div class="hstat-num">7/7</div><div class="hstat-lbl">Days a Week</div></div>
+        <div class="hstat"><div class="hstat-num">NYC</div><div class="hstat-lbl">Upper East Side</div></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=900&q=85" alt="Womens Haircut NYC Honey Bliss Salon" onerror="this.style.background='linear-gradient(135deg,#edf7f0,#4f9467)';this.removeAttribute('src');"/>
+      <div class="hero-badge-float"><strong>NYC Salon</strong><span>Upper East Side</span></div>
+    </div>
+  </section>
+
+  <div class="service-marquee">
+    <div class="marquee-inner">
+      <span class="marquee-item">Womens Haircut</span><span class="marquee-item">Precision Cut</span><span class="marquee-item">Layered Haircut</span><span class="marquee-item">Blowout Styling</span><span class="marquee-item">Hair Color</span><span class="marquee-item">Hair Highlights</span><span class="marquee-item">Balayage</span><span class="marquee-item">Hair Extensions</span><span class="marquee-item">Keratin Smoothing</span><span class="marquee-item">Hair Gloss</span><span class="marquee-item">Womens Haircut</span><span class="marquee-item">Precision Cut</span><span class="marquee-item">Layered Haircut</span><span class="marquee-item">Blowout Styling</span><span class="marquee-item">Hair Color</span><span class="marquee-item">Hair Highlights</span><span class="marquee-item">Balayage</span><span class="marquee-item">Hair Extensions</span><span class="marquee-item">Keratin Smoothing</span><span class="marquee-item">Hair Gloss</span>
+    </div>
+  </div>
+
+  <section class="bg-ivory">
+    <div class="container">
+      <div class="features-split">
+        <div class="features-img-col">
+          <div class="feat-accent"></div>
+          <img src="https://images.unsplash.com/photo-1500840216050-6ffa99d75160?w=700&q=85" alt="Womens Haircut NYC Styling Session" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#edf7f0,#4f9467)';this.style.minHeight='520px';this.style.borderRadius='16px';this.removeAttribute('src');"/>
+          <div class="feat-badge"><strong>Expert</strong><small>NYC Stylists</small></div>
+        </div>
+        <div>
+          <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Why Honey Bliss</div></div>
+          <h2 class="sec-title">NYC's Women's<br/><em>Hair Destination</em></h2>
+          <p class="sec-sub" style="margin-bottom:12px;">At Honey Bliss Salon, every women's haircut begins with a genuine consultation. Our Manhattan stylists listen, collaborate, and tailor every cut and color to your face shape, lifestyle, and vision — because great hair is personal.</p>
+          <div class="features-list">
+            <div class="feat-item">
+              <div class="feat-icon">✂️</div>
+              <div class="feat-body"><h4>Precision Cutting Technique</h4><p>Every cut is crafted using professional precision technique — whether you want a sleek bob, flowing layers, a textured crop, or a transformative new style.</p></div>
+            </div>
+            <div class="feat-item">
+              <div class="feat-icon">🎨</div>
+              <div class="feat-body"><h4>Custom Color & Highlights</h4><p>From balayage and highlights to full color — our expert Manhattan colorists create customized, dimensional results that complement your natural beauty.</p></div>
+            </div>
+            <div class="feat-item">
+              <div class="feat-icon">💚</div>
+              <div class="feat-body"><h4>Open 7 Days a Week</h4><p>Honey Bliss is open Monday through Sunday — because your schedule matters as much as your hair. Book online or call 929-224-5197 anytime.</p></div>
+            </div>
+          </div>
+          <button class="btn-primary" onclick="showPage('page-contact',null)">Book Appointment</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-ivory">
+    <div class="container">
+      <div class="testi-layout">
+        <div class="testi-left">
+          <div class="big-quote">"</div>
+          <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Client Love</div></div>
+          <h2 class="sec-title" style="margin-bottom:16px;">What Our<br/><em>Clients Say</em></h2>
+          <p style="color:var(--muted);font-size:15px;line-height:1.80;font-weight:400;margin-bottom:28px;">Real results from women across Manhattan who love their Honey Bliss looks.</p>
+          <a href="https://www.google.com/maps?cid=13139333984178499011" target="_blank" class="btn-primary" style="font-size:13px;padding:12px 28px;">Read All Reviews</a>
+        </div>
+        <div class="testi-right">
+          <div class="testi-card"><div class="testi-tag">Precision Haircut</div><div class="stars">★★★★★</div><p>I've had my hair cut at salons all over Manhattan and Honey Bliss is genuinely the best. My stylist really listened to what I wanted — not just nodding along — and the result was exactly the layered, lived-in look I'd been trying to describe for years.</p><div class="testi-author"><div class="testi-avatar">C</div><div><div class="testi-name">Caroline M.</div><div class="testi-loc">Upper East Side, NYC</div></div></div></div>
+          <div class="testi-card"><div class="testi-tag">Balayage & Styling</div><div class="stars">★★★★★</div><p>My balayage turned out gorgeous — exactly the warm, natural tones I asked for. The color grew out beautifully and I've gotten so many compliments. The salon itself is clean, pretty, and the vibe is really welcoming. My new go-to in NYC.</p><div class="testi-author"><div class="testi-avatar">A</div><div><div class="testi-name">Alicia P.</div><div class="testi-loc">Manhattan, NYC</div></div></div></div>
+          <div class="testi-card"><div class="testi-tag">Blowout & Extensions</div><div class="stars">★★★★★</div><p>I came in for a blowout and asked about extensions while I was there. The stylist gave me an honest assessment of what would work for my hair type and the result is so natural looking. Extremely knowledgeable team, fair prices, and great energy.</p><div class="testi-author"><div class="testi-avatar">J</div><div><div class="testi-name">Jamie L.</div><div class="testi-loc">New York, NY</div></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-cream">
+    <div class="container">
+      <div class="centered" style="margin-bottom:52px;">
+        <div class="sec-eyebrow" style="justify-content:center;"><div class="eyebrow-line"></div><div class="eyebrow-text">The Honey Bliss Difference</div></div>
+        <h2 class="sec-title">Why Women Choose<br/><em>Honey Bliss Salon</em></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card"><div class="why-icon">✂️</div><h3>Precision Cuts</h3><p>Expert women's haircuts crafted to your face shape, hair texture, and personal style — from classic to contemporary.</p></div>
+        <div class="why-card"><div class="why-icon">🌿</div><h3>7 Days a Week</h3><p>Open Monday through Sunday so you can book around your schedule, not the other way around.</p></div>
+        <div class="why-card"><div class="why-icon">🎨</div><h3>Custom Color</h3><p>Balayage, highlights, full color — tailored to your skin tone and hair goals by skilled Manhattan colorists.</p></div>
+        <div class="why-card"><div class="why-icon">💇‍♀️</div><h3>Expert Stylists</h3><p>Experienced, passionate stylists who listen first — every cut and color is a genuine collaboration.</p></div>
+        <div class="why-card"><div class="why-icon">✨</div><h3>Blowout & Styling</h3><p>Professional blowout and styling services that leave you looking polished for any occasion.</p></div>
+        <div class="why-card"><div class="why-icon">🌸</div><h3>Extensions & Care</h3><p>Natural-looking women's hair extensions with expert application and aftercare advice included.</p></div>
+        <div class="why-card"><div class="why-icon">💳</div><h3>Easy Payment</h3><p>Cash, checks, and all major credit cards accepted for every service at Honey Bliss.</p></div>
+        <div class="why-card"><div class="why-icon">📍</div><h3>Upper East Side</h3><p>128 E 84th St, Suite 2 — perfectly situated for clients across Manhattan and beyond.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-strip">
+    <h2>Book Your <em>Cut & Color</em><br/>at Honey Bliss Today.</h2>
+    <p>Mon–Sun 9AM–5PM · Cash, Check & All CC · 128 E 84th St, Suite 2 · NYC 10028</p>
+    <div class="cta-btns">
+      <button class="btn-white" onclick="showPage('page-contact',null)">Book Appointment</button>
+      <a href="tel:9292245197" class="btn-outline-white">Call 929-224-5197</a>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div id="page-about" class="page">
+  <section style="padding:80px 24px 60px;background:var(--sage-light);">
+    <div class="container">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">About Us</div></div>
+      <h1 style="font-family:'Josefin Sans',sans-serif;color:var(--espresso);font-size:clamp(2.2rem,4.8vw,4rem);font-weight:700;line-height:1.14;max-width:720px;margin-bottom:20px;text-transform:uppercase;letter-spacing:2px;">Manhattan's <em style="font-style:italic;color:var(--sage2);font-weight:300;text-transform:none;letter-spacing:1px;">Favourite</em><br/>Women's Salon</h1>
+      <p style="color:var(--muted);font-size:17px;max-width:640px;line-height:1.88;font-weight:400;">Honey Bliss Salon brings expert women's haircuts, color, and styling to the Upper East Side — where every client leaves feeling genuinely seen, heard, and beautiful.</p>
+    </div>
+  </section>
+  <div class="about-editorial">
+    <div class="about-img-side"><img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=700&q=85" alt="Honey Bliss Womens Salon NYC" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#edf7f0,#4f9467)';"/></div>
+    <div class="about-text-side">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Our Story</div></div>
+      <h2 class="sec-title">Built for Women<br/><em>Who Love Great Hair</em></h2>
+      <p>Honey Bliss Salon on the Upper East Side was created with a single purpose — to give women a hair salon where they feel truly cared for. From the moment you walk in, our team is focused entirely on you: your vision, your lifestyle, and the results that will make you walk out smiling.</p>
+      <p>Our stylists specialize in women's precision cuts, creative color, and everything from simple trims to complete style transformations. We're open every day of the week to fit around your busy NYC life.</p>
+      <ul class="about-checks">
+        <li><div class="check-dot"></div>Women's haircuts, trims & styling</li>
+        <li><div class="check-dot"></div>Precision cuts, layered cuts & bobs</li>
+        <li><div class="check-dot"></div>Balayage, highlights & full hair color</li>
+        <li><div class="check-dot"></div>Blowout styling & hair gloss treatments</li>
+        <li><div class="check-dot"></div>Hair extensions & keratin smoothing</li>
+        <li><div class="check-dot"></div>Open Mon–Sun, 9AM to 5PM</li>
+      </ul>
+      <button class="btn-primary" onclick="showPage('page-contact',null)">Book Appointment</button>
+    </div>
+  </div>
+  <section class="bg-linen">
+    <div class="container">
+      <div class="faq-cols">
+        <div class="faq-sidebar">
+          <div class="big-text">Your<br/>Questions.</div>
+          <p>Common questions from women booking haircuts and color services at Honey Bliss Salon.</p>
+          <a href="tel:9292245197" class="btn-primary" style="font-size:13px;padding:12px 26px;">Call 929-224-5197</a>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Do you offer free haircut consultations?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Yes — every appointment at Honey Bliss begins with a dedicated consultation. We listen to your goals, assess your hair type and face shape, and make personalized recommendations before any scissors come out. Great haircuts start with great conversations.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What women's haircut styles do you specialize in?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">We specialize in precision cuts, layered haircuts, bobs, lobs, textured cuts, bangs, and modern trending styles. Our stylists are trained in both classic and contemporary cutting techniques, so whether you want a timeless look or something fresh and modern, we've got you covered.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Can I book hair color and a cut in the same appointment?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Absolutely. Many of our clients book a cut-and-color appointment in a single visit. Just let us know when you call or fill out the form so we can reserve the right amount of time. This is great for balayage, highlights, and full-color sessions paired with a fresh cut.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Do you offer hair extensions?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Yes — we offer professional women's hair extensions with expert application for a natural, seamless result. We recommend a consultation first so our stylist can assess your hair and recommend the best extension type and method for your needs.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What are your hours and how do I book?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">We're open Monday through Sunday, 9AM to 5PM (Tuesday 7:09AM–5PM). Call 929-224-5197 or fill out the contact form to book your appointment. We accept cash, checks, and all major credit cards.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="cta-strip"><h2>Your Best Hair<br/><em>Is One Appointment Away.</em></h2><p>Upper East Side · Mon–Sun 9AM–5PM · Cash, Check & CC</p><div class="cta-btns"><button class="btn-white" onclick="showPage('page-contact',null)">Book Appointment</button><a href="tel:9292245197" class="btn-outline-white">Call 929-224-5197</a></div></div>
+</div>
+
+<!-- SERVICES -->
+<div id="page-services" class="page">
+  <section style="padding:80px 24px 60px;background:var(--sage-light);">
+    <div class="container">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">All Services</div></div>
+      <h1 style="font-family:'Josefin Sans',sans-serif;color:var(--espresso);font-size:clamp(2.2rem,4.8vw,3.8rem);font-weight:700;line-height:1.14;max-width:700px;margin-bottom:20px;text-transform:uppercase;letter-spacing:2px;">Every Service<br/><em style="color:var(--sage2);font-style:italic;font-weight:300;text-transform:none;">She Deserves</em></h1>
+      <p style="color:var(--muted);font-size:16px;max-width:560px;line-height:1.88;font-weight:400;">Expert women's hair services in Manhattan. Mon–Sun 9AM–5PM · 929-224-5197.</p>
+    </div>
+  </section>
+  <section style="padding:96px 0;">
+    <div class="svc-grid">
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=500&q=80" alt="Womens Haircut NYC" loading="lazy" onerror="this.style.background='#edf7f0';this.style.height='200px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">01</div><h3>Women's Haircut</h3><p>Expert women's haircuts tailored to your face shape, hair type, and personal style — from classic precision cuts to modern, lived-in styles that are easy to manage at home.</p><div class="svc-link" onclick="showPage('page-contact',null)">Book Now</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?w=500&q=80" alt="Layered Haircut NYC" loading="lazy" onerror="this.style.background='#edf7f0';this.style.height='200px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">02</div><h3>Layered Haircut</h3><p>Beautifully crafted layered cuts that add volume, movement, and dimension — enhancing your natural texture and making everyday styling effortless.</p><div class="svc-link" onclick="showPage('page-contact',null)">Book Now</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?w=500&q=80" alt="Blowout Styling NYC" loading="lazy" onerror="this.style.background='#edf7f0';this.style.height='200px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">03</div><h3>Blowout Styling</h3><p>Professional blowout and styling for sleek, bouncy, polished results — perfect for any occasion, from everyday to event-ready in one expertly styled appointment.</p><div class="svc-link" onclick="showPage('page-contact',null)">Book Now</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?w=500&q=80" alt="Hair Color Women NYC" loading="lazy" onerror="this.style.background='#edf7f0';this.style.height='200px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">04</div><h3>Women's Hair Coloring</h3><p>Full hair color services — from single-process to multi-tonal creative color — crafted to complement your complexion and deliver vibrant, long-lasting results.</p><div class="svc-link" onclick="showPage('page-contact',null)">Book Now</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=500&q=80" alt="Hair Highlights Women NYC" loading="lazy" onerror="this.style.background='#edf7f0';this.style.height='200px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">05</div><h3>Women's Hair Highlights</h3><p>Dimensional highlights and balayage that add depth, brightness, and natural-looking dimension — applied with the precision and care your hair deserves.</p><div class="svc-link" onclick="showPage('page-contact',null)">Book Now</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1607779097040-26e80aa78e66?w=500&q=80" alt="Hair Extensions Women NYC" loading="lazy" onerror="this.style.background='#edf7f0';this.style.height='200px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">06</div><h3>Women's Hair Extensions</h3><p>Natural-looking hair extensions professionally applied for seamless length and volume — with expert aftercare advice to keep your extensions looking their best.</p><div class="svc-link" onclick="showPage('page-contact',null)">Book Now</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=500&q=80" alt="Keratin Smoothing NYC" loading="lazy" onerror="this.style.background='#edf7f0';this.style.height='200px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">07</div><h3>Keratin Smoothing</h3><p>Professional keratin smoothing treatment for frizz-free, manageable hair — results that last months and make styling faster and easier every single day.</p><div class="svc-link" onclick="showPage('page-contact',null)">Book Now</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=500&q=80" alt="Hair Gloss Treatment NYC" loading="lazy" onerror="this.style.background='#edf7f0';this.style.height='200px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">08</div><h3>Hair Gloss & Shine</h3><p>A professional hair gloss treatment that enhances color vibrancy, adds mirror-like shine, and leaves hair looking and feeling healthier after just one session.</p><div class="svc-link" onclick="showPage('page-contact',null)">Book Now</div></div></div>
+      <div class="svc-tile"><img class="svc-tile-img" src="https://images.unsplash.com/photo-1500840216050-6ffa99d75160?w=500&q=80" alt="Haircut Transformation NYC" loading="lazy" onerror="this.style.background='#edf7f0';this.style.height='200px';this.style.display='block';this.removeAttribute('src');"/><div class="svc-tile-body"><div class="svc-num">09</div><h3>Haircut Transformation</h3><p>Ready for something completely new? Our Manhattan stylists love a transformation — full consultation included, with expert guidance on the style that will suit you best.</p><div class="svc-link" onclick="showPage('page-contact',null)">Book Now</div></div></div>
+    </div>
+  </section>
+  <div class="cta-strip"><h2>Your Hair Transformation<br/><em>Starts Here.</em></h2><p>128 E 84th St, Suite 2, NYC · Mon–Sun 9AM–5PM</p><div class="cta-btns"><button class="btn-white" onclick="showPage('page-contact',null)">Book Appointment</button><a href="tel:9292245197" class="btn-outline-white">Call 929-224-5197</a></div></div>
+</div>
+
+<!-- CONTACT -->
+<div id="page-contact" class="page">
+  <section style="padding:80px 24px 60px;background:var(--sage-light);">
+    <div class="container">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Book Appointment</div></div>
+      <h1 style="font-family:'Josefin Sans',sans-serif;color:var(--espresso);font-size:clamp(2.2rem,4.8vw,3.8rem);font-weight:700;line-height:1.14;max-width:700px;margin-bottom:18px;text-transform:uppercase;letter-spacing:2px;">Contact<br/><em style="color:var(--sage2);font-style:italic;font-weight:300;text-transform:none;">Honey Bliss Salon</em></h1>
+      <p style="color:var(--muted);font-size:16px;max-width:540px;line-height:1.88;font-weight:400;">Call 929-224-5197 or fill out the form to book. Open Mon–Sun 9AM–5PM · 128 E 84th St, Suite 2.</p>
+    </div>
+  </section>
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-form-wrap">
+          <h3>Book Your Appointment</h3>
+          <p>Fill out the form and our team will confirm your appointment promptly. For fastest booking call 929-224-5197 directly.</p>
+          <div class="form-row">
+            <div class="form-group"><label>First Name</label><input type="text" id="fname" placeholder="Caroline"/></div>
+            <div class="form-group"><label>Last Name</label><input type="text" id="lname" placeholder="Moore"/></div>
+          </div>
+          <div class="form-group"><label>Phone Number</label><input type="tel" id="phone" placeholder="(929) 000-0000"/></div>
+          <div class="form-group"><label>Email Address</label><input type="email" id="email" placeholder="caroline@email.com"/></div>
+          <div class="form-group"><label>Service Needed</label>
+            <select id="svc">
+              <option value="">Select a Service</option>
+              <option>Women's Haircut</option>
+              <option>Layered Haircut</option>
+              <option>Blowout Styling</option>
+              <option>Women's Hair Coloring</option>
+              <option>Hair Highlights</option>
+              <option>Balayage</option>
+              <option>Women's Hair Extensions</option>
+              <option>Keratin Smoothing</option>
+              <option>Hair Gloss & Shine</option>
+              <option>Haircut Transformation</option>
+              <option>Multiple Services</option>
+              <option>Not Sure — Need Consultation</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Tell Us About Your Hair & Goals</label><textarea id="msg" placeholder="Tell us about your hair type, current look, and what you'd like to achieve. We'll tailor the perfect appointment for you..."></textarea></div>
+          <button class="form-submit" onclick="submitForm()">Request Appointment</button>
+          <div class="success-msg" id="successMsg">✓ Request received! We'll confirm your appointment shortly. For fastest booking call 929-224-5197.</div>
+        </div>
+        <div class="contact-details">
+          <div class="contact-details-header"><h3>Visit Us on the<br/>Upper East Side</h3><p>Honey Bliss Salon Women's Haircut is located at 128 E 84th St, Suite 2 — in the heart of the Upper East Side, Manhattan.</p></div>
+          <div class="detail-item"><div class="detail-icon">📞</div><div><h4>Phone</h4><a href="tel:9292245197">929-224-5197</a></div></div>
+          <div class="detail-item"><div class="detail-icon">📍</div><div><h4>Address</h4><span>128 E 84th St, Suite 2<br/>New York, NY 10028</span></div></div>
+          <div class="detail-item"><div class="detail-icon">🕐</div><div><h4>Hours</h4><span>Mon–Sun: 9AM – 5PM<br/>Tuesday: 7:09AM – 5PM</span></div></div>
+          <div class="detail-item"><div class="detail-icon">💳</div><div><h4>Payment</h4><span>Cash · Checks · All Credit Cards</span></div></div>
+          <div class="detail-item" style="border-bottom:none;"><div class="detail-icon">🌐</div><div><h4>Website</h4><a href="http://www.honeyblisssalon.com/" target="_blank">honeyblisssalon.com</a></div></div>
+          <a href="https://www.google.com/maps?cid=13139333984178499011" target="_blank" class="gmaps-btn">📍 Open in Google Maps</a>
+          <div class="map-embed"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3009.463306257277!2d-73.95689949999999!3d40.7781852!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2591d30ea74b5%3A0xb6584aa4b82d6dc3!2sWomens%20Haircut%20NYC!5e1!3m2!1sen!2s!4v1782884638384!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="https://s.floomby.com/uploads/s/010726/vgV17QUW.jpg?download=1&name=Screenshot-01-07-2026%2005:10:23.jpg" alt="Honey Bliss Salon Womens Haircut NYC" onerror="this.style.display='none'"/>
+      <h4>Honey Bliss Salon</h4>
+      <p>Manhattan's expert women's haircut and hair styling destination on the Upper East Side — precision cuts, color, extensions, blowouts, and more, open 7 days a week.</p>
+    </div>
+    <div class="footer-col"><h5>Navigate</h5><ul><li><a href="#" onclick="showPage('page-home',null);return false;">Home</a></li><li><a href="#" onclick="showPage('page-about',null);return false;">About Us</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Our Services</a></li><li><a href="#" onclick="showPage('page-contact',null);return false;">Book Appointment</a></li><li><a href="http://www.honeyblisssalon.com/" target="_blank">honeyblisssalon.com</a></li></ul></div>
+    <div class="footer-col"><h5>Services</h5><ul><li><a href="#" onclick="showPage('page-services',null);return false;">Women's Haircut</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Layered Haircut</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Hair Coloring</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Hair Highlights</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Blowout Styling</a></li><li><a href="#" onclick="showPage('page-services',null);return false;">Hair Extensions</a></li></ul></div>
+    <div class="footer-col"><h5>Contact</h5><p>📍 128 E 84th St, Suite 2<br/>New York, NY 10028</p><br/><p>📞 <a href="tel:9292245197">929-224-5197</a></p><br/><p>🕐 Mon–Sun: 9AM–5PM</p><br/><p>💳 Cash · Check · CC</p></div>
+  </div>
+  <hr class="footer-divider"/>
+  <div class="footer-bottom"><span>© 2026 Womens Haircut NYC · Honey Bliss Salon. All rights reserved.</span><span>Women's Haircut Manhattan · Hair Color NYC · Upper East Side Salon</span></div>
+</footer>
+
+<a href="tel:9292245197" class="float-cta"><div class="float-btn"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg><span class="call-text">929-224-5197</span></div></a>
+
+<script>
+function showPage(id,el){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById(id).classList.add('active');document.querySelectorAll('.nav-link').forEach(a=>a.classList.remove('active'));if(el&&el.classList){el.classList.add('active');}else{document.querySelectorAll('.nav-link').forEach(a=>{if(a.getAttribute('onclick')&&a.getAttribute('onclick').includes("'"+id+"'"))a.classList.add('active');});}window.scrollTo({top:0,behavior:'smooth'});}
+function toggleMenu(){document.getElementById('hamburger').classList.toggle('open');document.getElementById('mobileNav').classList.toggle('open');}
+function toggleFaq(el){var ans=el.nextElementSibling;var isOpen=el.classList.contains('open');document.querySelectorAll('.faq-q').forEach(q=>{q.classList.remove('open');q.nextElementSibling.classList.remove('open');});if(!isOpen){el.classList.add('open');ans.classList.add('open');}}
+function submitForm(){var f=document.getElementById('fname').value.trim(),l=document.getElementById('lname').value.trim(),e=document.getElementById('email').value.trim(),p=document.getElementById('phone').value.trim();if(!f||!l||!e||!p){alert('Please fill in all required fields.');return;}document.getElementById('successMsg').style.display='block';['fname','lname','email','phone','msg'].forEach(function(id){var el=document.getElementById(id);if(el)el.value='';});var st=document.getElementById('svc');if(st)st.selectedIndex=0;}
+</script>
+</body>
+</html>
